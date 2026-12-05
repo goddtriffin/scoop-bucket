@@ -1,0 +1,30 @@
+{
+    "version": "0.1.2",
+    "description": "Validate JSON and YAML against a JSON Schema, and generate Rust types from a schema.",
+    "homepage": "https://www.jsonschemars.com",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/goddtriffin/json-schema-rs/releases/download/v0.1.2/jsonschemars-x86_64-pc-windows-msvc.zip",
+            "hash": "539b3dc2b2964fefd459a2eedee70e02ecb8f9a027d68c2fd6f6ac168ee93a2d"
+        },
+        "arm64": {
+            "url": "https://github.com/goddtriffin/json-schema-rs/releases/download/v0.1.2/jsonschemars-aarch64-pc-windows-msvc.zip",
+            "hash": "ab62cc58d60667735aa8103afde581a76478c9a62651bae367cb3e124c92e299"
+        }
+    },
+    "bin": "jsonschemars.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/goddtriffin/json-schema-rs/releases/download/v$version/jsonschemars-x86_64-pc-windows-msvc.zip",
+                "hash": { "url": "$url.sha256" }
+            },
+            "arm64": {
+                "url": "https://github.com/goddtriffin/json-schema-rs/releases/download/v$version/jsonschemars-aarch64-pc-windows-msvc.zip",
+                "hash": { "url": "$url.sha256" }
+            }
+        }
+    }
+}
